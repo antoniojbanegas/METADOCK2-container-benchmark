@@ -1,0 +1,385 @@
+servidor,entorno,receptor,atomos_receptor,atomos_ligando,configuration,time_s
+Cajal,Without container,1B9J,8247,66,M1,1055.27
+Cajal,Without container,1ELW,1813,115,M1,75.29
+Cajal,Without container,2B6N,3857,41,M1,183.66
+Cajal,Without container,2OXW,2412,39,M1,67.32
+Cajal,Without container,2OY2,2382,39,M1,65.24
+Cajal,Without container,3BS4,4098,56,M1,173.01
+Cajal,Without container,3GQ1,1386,66,M1,31.83
+Cajal,Without container,3TDD,98914,89,M1,154229.49
+Cajal,Singularity,1B9J,8247,66,M1,1057.85
+Cajal,Singularity,1ELW,1813,115,M1,74.08
+Cajal,Singularity,2B6N,3857,41,M1,180.9
+Cajal,Singularity,2OXW,2412,39,M1,66.06
+Cajal,Singularity,2OY2,2382,39,M1,64.04
+Cajal,Singularity,3BS4,4098,56,M1,168.37
+Cajal,Singularity,3GQ1,1386,66,M1,31.21
+Cajal,Singularity,3TDD,98914,89,M1,153751.86
+Cajal,Docker,1B9J,8247,66,M1,1063.01
+Cajal,Docker,1ELW,1813,115,M1,73.85
+Cajal,Docker,2B6N,3857,41,M1,180.53
+Cajal,Docker,2OXW,2412,39,M1,66.05
+Cajal,Docker,2OY2,2382,39,M1,64.01
+Cajal,Docker,3BS4,4098,56,M1,168.35
+Cajal,Docker,3GQ1,1386,66,M1,31.16
+Cajal,Docker,3TDD,98914,89,M1,156615.37
+Cajal,Apptainer,1B9J,8247,66,M1,1046.65
+Cajal,Apptainer,1ELW,1813,115,M1,74.05
+Cajal,Apptainer,2B6N,3857,41,M1,181.18
+Cajal,Apptainer,2OXW,2412,39,M1,66.03
+Cajal,Apptainer,2OY2,2382,39,M1,63.92
+Cajal,Apptainer,3BS4,4098,56,M1,168.26
+Cajal,Apptainer,3GQ1,1386,66,M1,31.12
+Cajal,Apptainer,3TDD,98914,89,M1,154263.09
+Torrevieja,Without container,1B9J,8247,66,M1,475.27
+Torrevieja,Without container,1ELW,1813,115,M1,34.27
+Torrevieja,Without container,2B6N,3857,41,M1,81.45
+Torrevieja,Without container,2OXW,2412,39,M1,30.86
+Torrevieja,Without container,2OY2,2382,39,M1,29.44
+Torrevieja,Without container,3BS4,4098,56,M1,76.99
+Torrevieja,Without container,3GQ1,1386,66,M1,14.52
+Torrevieja,Without container,3TDD,98914,89,M1,69499.7
+Torrevieja,Singularity,1B9J,8247,66,M1,475.25
+Torrevieja,Singularity,1ELW,1813,115,M1,34.34
+Torrevieja,Singularity,2B6N,3857,41,M1,81.4
+Torrevieja,Singularity,2OXW,2412,39,M1,30.84
+Torrevieja,Singularity,2OY2,2382,39,M1,29.43
+Torrevieja,Singularity,3BS4,4098,56,M1,77.02
+Torrevieja,Singularity,3GQ1,1386,66,M1,14.53
+Torrevieja,Singularity,3TDD,98914,89,M1,69504.22
+Torrevieja,Docker,1B9J,8247,66,M1,479.95
+Torrevieja,Docker,1ELW,1813,115,M1,34.3
+Torrevieja,Docker,2B6N,3857,41,M1,81.57
+Torrevieja,Docker,2OXW,2412,39,M1,30.77
+Torrevieja,Docker,2OY2,2382,39,M1,29.41
+Torrevieja,Docker,3BS4,4098,56,M1,77.0
+Torrevieja,Docker,3GQ1,1386,66,M1,14.51
+Torrevieja,Docker,3TDD,98914,89,M1,69766.12
+Torrevieja,Apptainer,1B9J,8247,66,M1,476.83
+Torrevieja,Apptainer,1ELW,1813,115,M1,34.49
+Torrevieja,Apptainer,2B6N,3857,41,M1,81.61
+Torrevieja,Apptainer,2OXW,2412,39,M1,30.97
+Torrevieja,Apptainer,2OY2,2382,39,M1,29.51
+Torrevieja,Apptainer,3BS4,4098,56,M1,77.19
+Torrevieja,Apptainer,3GQ1,1386,66,M1,14.52
+Torrevieja,Apptainer,3TDD,98914,89,M1,69510.17
+Venus,Without container,1B9J,8247,66,M1,119.03
+Venus,Without container,1ELW,1813,115,M1,10.37
+Venus,Without container,2B6N,3857,41,M1,21.61
+Venus,Without container,2OXW,2412,39,M1,8.45
+Venus,Without container,2OY2,2382,39,M1,8.46
+Venus,Without container,3BS4,4098,56,M1,20.98
+Venus,Without container,3GQ1,1386,66,M1,4.76
+Venus,Without container,3TDD,98914,89,M1,17689.71
+Venus,Singularity,1B9J,8247,66,M1,118.71
+Venus,Singularity,1ELW,1813,115,M1,10.28
+Venus,Singularity,2B6N,3857,41,M1,21.55
+Venus,Singularity,2OXW,2412,39,M1,8.47
+Venus,Singularity,2OY2,2382,39,M1,8.52
+Venus,Singularity,3BS4,4098,56,M1,21.01
+Venus,Singularity,3GQ1,1386,66,M1,4.76
+Venus,Singularity,3TDD,98914,89,M1,17690.69
+Venus,Docker,1B9J,8247,66,M1,118.84
+Venus,Docker,1ELW,1813,115,M1,10.26
+Venus,Docker,2B6N,3857,41,M1,21.49
+Venus,Docker,2OXW,2412,39,M1,8.42
+Venus,Docker,2OY2,2382,39,M1,8.44
+Venus,Docker,3BS4,4098,56,M1,21.09
+Venus,Docker,3GQ1,1386,66,M1,4.71
+Venus,Docker,3TDD,98914,89,M1,17693.58
+Venus,Apptainer,1B9J,8247,66,M1,118.91
+Venus,Apptainer,1ELW,1813,115,M1,10.41
+Venus,Apptainer,2B6N,3857,41,M1,21.69
+Venus,Apptainer,2OXW,2412,39,M1,8.52
+Venus,Apptainer,2OY2,2382,39,M1,8.51
+Venus,Apptainer,3BS4,4098,56,M1,21.15
+Venus,Apptainer,3GQ1,1386,66,M1,4.87
+Venus,Apptainer,3TDD,98914,89,M1,17612.83
+Jupiter,Without container,1B9J,8247,66,M1,384.93
+Jupiter,Without container,1ELW,1813,115,M1,27.83
+Jupiter,Without container,2B6N,3857,41,M1,66.93
+Jupiter,Without container,2OXW,2412,39,M1,25.03
+Jupiter,Without container,2OY2,2382,39,M1,24.99
+Jupiter,Without container,3BS4,4098,56,M1,62.63
+Jupiter,Without container,3GQ1,1386,66,M1,12.92
+Jupiter,Without container,3TDD,98914,89,M1,56364.12
+Jupiter,Singularity,1B9J,8247,66,M1,384.86
+Jupiter,Singularity,1ELW,1813,115,M1,27.73
+Jupiter,Singularity,2B6N,3857,41,M1,66.94
+Jupiter,Singularity,2OXW,2412,39,M1,24.94
+Jupiter,Singularity,2OY2,2382,39,M1,24.97
+Jupiter,Singularity,3BS4,4098,56,M1,62.61
+Jupiter,Singularity,3GQ1,1386,66,M1,12.98
+Jupiter,Singularity,3TDD,98914,89,M1,56342.26
+Jupiter,Docker,1B9J,8247,66,M1,384.99
+Jupiter,Docker,1ELW,1813,115,M1,27.74
+Jupiter,Docker,2B6N,3857,41,M1,66.92
+Jupiter,Docker,2OXW,2412,39,M1,24.96
+Jupiter,Docker,2OY2,2382,39,M1,24.92
+Jupiter,Docker,3BS4,4098,56,M1,62.66
+Jupiter,Docker,3GQ1,1386,66,M1,12.96
+Jupiter,Docker,3TDD,98914,89,M1,56367.47
+Jupiter,Apptainer,1B9J,8247,66,M1,384.91
+Jupiter,Apptainer,1ELW,1813,115,M1,27.76
+Jupiter,Apptainer,2B6N,3857,41,M1,66.91
+Jupiter,Apptainer,2OXW,2412,39,M1,24.96
+Jupiter,Apptainer,2OY2,2382,39,M1,24.97
+Jupiter,Apptainer,3BS4,4098,56,M1,62.65
+Jupiter,Apptainer,3GQ1,1386,66,M1,12.96
+Jupiter,Apptainer,3TDD,98914,89,M1,56345.78
+Cajal,Without container,1B9J,8247,66,M2,2099.95
+Cajal,Without container,1ELW,1813,115,M2,146.53
+Cajal,Without container,2B6N,3857,41,M2,363.53
+Cajal,Without container,2OXW,2412,39,M2,131.57
+Cajal,Without container,2OY2,2382,39,M2,129.52
+Cajal,Without container,3BS4,4098,56,M2,342.59
+Cajal,Without container,3GQ1,1386,66,M2,62.64
+Cajal,Without container,3TDD,98914,89,M2,307498.13
+Cajal,Singularity,1B9J,8247,66,M2,2079.02
+Cajal,Singularity,1ELW,1813,115,M2,144.71
+Cajal,Singularity,2B6N,3857,41,M2,357.24
+Cajal,Singularity,2OXW,2412,39,M2,129.4
+Cajal,Singularity,2OY2,2382,39,M2,127.32
+Cajal,Singularity,3BS4,4098,56,M2,336.06
+Cajal,Singularity,3GQ1,1386,66,M2,61.67
+Cajal,Singularity,3TDD,98914,89,M2,308425.42
+Cajal,Docker,1B9J,8247,66,M2,2217.58
+Cajal,Docker,1ELW,1813,115,M2,143.86
+Cajal,Docker,2B6N,3857,41,M2,357.39
+Cajal,Docker,2OXW,2412,39,M2,129.36
+Cajal,Docker,2OY2,2382,39,M2,127.29
+Cajal,Docker,3BS4,4098,56,M2,336.03
+Cajal,Docker,3GQ1,1386,66,M2,61.64
+Cajal,Docker,3TDD,98914,89,M2,307680.09
+Cajal,Apptainer,1B9J,8247,66,M2,2092.14
+Cajal,Apptainer,1ELW,1813,115,M2,144.65
+Cajal,Apptainer,2B6N,3857,41,M2,357.21
+Cajal,Apptainer,2OXW,2412,39,M2,129.27
+Cajal,Apptainer,2OY2,2382,39,M2,127.25
+Cajal,Apptainer,3BS4,4098,56,M2,336.14
+Cajal,Apptainer,3GQ1,1386,66,M2,61.57
+Cajal,Apptainer,3TDD,98914,89,M2,311447.59
+Torrevieja,Without container,1B9J,8247,66,M2,948.68
+Torrevieja,Without container,1ELW,1813,115,M2,65.71
+Torrevieja,Without container,2B6N,3857,41,M2,162.18
+Torrevieja,Without container,2OXW,2412,39,M2,59.63
+Torrevieja,Without container,2OY2,2382,39,M2,58.17
+Torrevieja,Without container,3BS4,4098,56,M2,153.18
+Torrevieja,Without container,3GQ1,1386,66,M2,28.4
+Torrevieja,Without container,3TDD,98914,89,M2,138920.95
+Torrevieja,Singularity,1B9J,8247,66,M2,948.61
+Torrevieja,Singularity,1ELW,1813,115,M2,65.8
+Torrevieja,Singularity,2B6N,3857,41,M2,162.19
+Torrevieja,Singularity,2OXW,2412,39,M2,59.66
+Torrevieja,Singularity,2OY2,2382,39,M2,58.21
+Torrevieja,Singularity,3BS4,4098,56,M2,153.22
+Torrevieja,Singularity,3GQ1,1386,66,M2,28.43
+Torrevieja,Singularity,3TDD,98914,89,M2,138923.66
+Torrevieja,Docker,1B9J,8247,66,M2,950.06
+Torrevieja,Docker,1ELW,1813,115,M2,65.93
+Torrevieja,Docker,2B6N,3857,41,M2,162.59
+Torrevieja,Docker,2OXW,2412,39,M2,59.67
+Torrevieja,Docker,2OY2,2382,39,M2,58.15
+Torrevieja,Docker,3BS4,4098,56,M2,153.21
+Torrevieja,Docker,3GQ1,1386,66,M2,28.37
+Torrevieja,Docker,3TDD,98914,89,M2,139441.55
+Torrevieja,Apptainer,1B9J,8247,66,M2,952.61
+Torrevieja,Apptainer,1ELW,1813,115,M2,65.9
+Torrevieja,Apptainer,2B6N,3857,41,M2,162.65
+Torrevieja,Apptainer,2OXW,2412,39,M2,55.4
+Torrevieja,Apptainer,2OY2,2382,39,M2,58.44
+Torrevieja,Apptainer,3BS4,4098,56,M2,153.54
+Torrevieja,Apptainer,3GQ1,1386,66,M2,28.38
+Torrevieja,Apptainer,3TDD,98914,89,M2,138925.41
+Venus,Without container,1B9J,8247,66,M2,235.95
+Venus,Without container,1ELW,1813,115,M2,18.65
+Venus,Without container,2B6N,3857,41,M2,41.32
+Venus,Without container,2OXW,2412,39,M2,15.6
+Venus,Without container,2OY2,2382,39,M2,15.19
+Venus,Without container,3BS4,4098,56,M2,40.08
+Venus,Without container,3GQ1,1386,66,M2,8.19
+Venus,Without container,3TDD,98914,89,M2,35319.72
+Venus,Singularity,1B9J,8247,66,M2,236.27
+Venus,Singularity,1ELW,1813,115,M2,18.59
+Venus,Singularity,2B6N,3857,41,M2,41.34
+Venus,Singularity,2OXW,2412,39,M2,15.61
+Venus,Singularity,2OY2,2382,39,M2,15.22
+Venus,Singularity,3BS4,4098,56,M2,40.05
+Venus,Singularity,3GQ1,1386,66,M2,8.28
+Venus,Singularity,3TDD,98914,89,M2,35243.0
+Venus,Docker,1B9J,8247,66,M2,236.51
+Venus,Docker,1ELW,1813,115,M2,18.61
+Venus,Docker,2B6N,3857,41,M2,41.25
+Venus,Docker,2OXW,2412,39,M2,15.58
+Venus,Docker,2OY2,2382,39,M2,15.29
+Venus,Docker,3BS4,4098,56,M2,40.21
+Venus,Docker,3GQ1,1386,66,M2,8.14
+Venus,Docker,3TDD,98914,89,M2,35279.94
+Venus,Apptainer,1B9J,8247,66,M2,236.093
+Venus,Apptainer,1ELW,1813,115,M2,18.63
+Venus,Apptainer,2B6N,3857,41,M2,41.46
+Venus,Apptainer,2OXW,2412,39,M2,15.67
+Venus,Apptainer,2OY2,2382,39,M2,15.49
+Venus,Apptainer,3BS4,4098,56,M2,40.37
+Venus,Apptainer,3GQ1,1386,66,M2,8.38
+Venus,Apptainer,3TDD,98914,89,M2,35296.21
+Jupiter,Without container,1B9J,8247,66,M2,768.07
+Jupiter,Without container,1ELW,1813,115,M2,54.46
+Jupiter,Without container,2B6N,3857,41,M2,132.75
+Jupiter,Without container,2OXW,2412,39,M2,48.86
+Jupiter,Without container,2OY2,2382,39,M2,47.36
+Jupiter,Without container,3BS4,4098,56,M2,124.17
+Jupiter,Without container,3GQ1,1386,66,M2,23.65
+Jupiter,Without container,3TDD,98914,89,M2,112675.99
+Jupiter,Singularity,1B9J,8247,66,M2,767.51
+Jupiter,Singularity,1ELW,1813,115,M2,54.37
+Jupiter,Singularity,2B6N,3857,41,M2,132.7
+Jupiter,Singularity,2OXW,2412,39,M2,48.91
+Jupiter,Singularity,2OY2,2382,39,M2,47.26
+Jupiter,Singularity,3BS4,4098,56,M2,124.14
+Jupiter,Singularity,3GQ1,1386,66,M2,23.58
+Jupiter,Singularity,3TDD,98914,89,M2,112621.48
+Jupiter,Docker,1B9J,8247,66,M2,768.07
+Jupiter,Docker,1ELW,1813,115,M2,54.46
+Jupiter,Docker,2B6N,3857,41,M2,132.71
+Jupiter,Docker,2OXW,2412,39,M2,48.96
+Jupiter,Docker,2OY2,2382,39,M2,47.25
+Jupiter,Docker,3BS4,4098,56,M2,124.21
+Jupiter,Docker,3GQ1,1386,66,M2,23.56
+Jupiter,Docker,3TDD,98914,89,M2,112680.69
+Jupiter,Apptainer,1B9J,8247,66,M2,767.61
+Jupiter,Apptainer,1ELW,1813,115,M2,54.41
+Jupiter,Apptainer,2B6N,3857,41,M2,132.12
+Jupiter,Apptainer,2OXW,2412,39,M2,48.92
+Jupiter,Apptainer,2OY2,2382,39,M2,47.26
+Jupiter,Apptainer,3BS4,4098,56,M2,124.25
+Jupiter,Apptainer,3GQ1,1386,66,M2,23.57
+Jupiter,Apptainer,3TDD,98914,89,M2,112609.05
+Cajal,Without container,1B9J,8247,66,M3,4203.85
+Cajal,Without container,1ELW,1813,115,M3,291.9
+Cajal,Without container,2B6N,3857,41,M3,725.131
+Cajal,Without container,2OXW,2412,39,M3,262.38
+Cajal,Without container,2OY2,2382,39,M3,257.16
+Cajal,Without container,3BS4,4098,56,M3,679.24
+Cajal,Without container,3GQ1,1386,66,M3,121.67
+Cajal,Without container,3TDD,98914,89,M3,610555.65
+Cajal,Singularity,1B9J,8247,66,M3,4228.28
+Cajal,Singularity,1ELW,1813,115,M3,288.78
+Cajal,Singularity,2B6N,3857,41,M3,713.84
+Cajal,Singularity,2OXW,2412,39,M3,258.175
+Cajal,Singularity,2OY2,2382,39,M3,252.02
+Cajal,Singularity,3BS4,4098,56,M3,671.52
+Cajal,Singularity,3GQ1,1386,66,M3,120.91
+Cajal,Singularity,3TDD,98914,89,M3,616830.24
+Cajal,Docker,1B9J,8247,66,M3,4185.51
+Cajal,Docker,1ELW,1813,115,M3,287.011
+Cajal,Docker,2B6N,3857,41,M3,713.73
+Cajal,Docker,2OXW,2412,39,M3,258.11
+Cajal,Docker,2OY2,2382,39,M3,251.98
+Cajal,Docker,3BS4,4098,56,M3,671.49
+Cajal,Docker,3GQ1,1386,66,M3,120.86
+Cajal,Docker,3TDD,98914,89,M3,617874.68
+Cajal,Apptainer,1B9J,8247,66,M3,4183.5
+Cajal,Apptainer,1ELW,1813,115,M3,288.76
+Cajal,Apptainer,2B6N,3857,41,M3,713.4
+Cajal,Apptainer,2OXW,2412,39,M3,258.07
+Cajal,Apptainer,2OY2,2382,39,M3,251.92
+Cajal,Apptainer,3BS4,4098,56,M3,672.14
+Cajal,Apptainer,3GQ1,1386,66,M3,120.8
+Cajal,Apptainer,3TDD,98914,89,M3,627487.06
+Torrevieja,Without container,1B9J,8247,66,M3,1891.2
+Torrevieja,Without container,1ELW,1813,115,M3,130.75
+Torrevieja,Without container,2B6N,3857,41,M3,323.45
+Torrevieja,Without container,2OXW,2412,39,M3,117.24
+Torrevieja,Without container,2OY2,2382,39,M3,114.44
+Torrevieja,Without container,3BS4,4098,56,M3,303.59
+Torrevieja,Without container,3GQ1,1386,66,M3,55.07
+Torrevieja,Without container,3TDD,98914,89,M3,276890.74
+Torrevieja,Singularity,1B9J,8247,66,M3,1891.14
+Torrevieja,Singularity,1ELW,1813,115,M3,130.68
+Torrevieja,Singularity,2B6N,3857,41,M3,323.4
+Torrevieja,Singularity,2OXW,2412,39,M3,117.27
+Torrevieja,Singularity,2OY2,2382,39,M3,114.45
+Torrevieja,Singularity,3BS4,4098,56,M3,303.53
+Torrevieja,Singularity,3GQ1,1386,66,M3,55.02
+Torrevieja,Singularity,3TDD,98914,89,M3,277785.54
+Torrevieja,Docker,1B9J,8247,66,M3,1897.61
+Torrevieja,Docker,1ELW,1813,115,M3,131.14
+Torrevieja,Docker,2B6N,3857,41,M3,324.43
+Torrevieja,Docker,2OXW,2412,39,M3,117.25
+Torrevieja,Docker,2OY2,2382,39,M3,114.33
+Torrevieja,Docker,3BS4,4098,56,M3,303.41
+Torrevieja,Docker,3GQ1,1386,66,M3,55.06
+Torrevieja,Docker,3TDD,98914,89,M3,278789.81
+Torrevieja,Apptainer,1B9J,8247,66,M3,1898.21
+Torrevieja,Apptainer,1ELW,1813,115,M3,131.2
+Torrevieja,Apptainer,2B6N,3857,41,M3,324.58
+Torrevieja,Apptainer,2OXW,2412,39,M3,117.66
+Torrevieja,Apptainer,2OY2,2382,39,M3,114.84
+Torrevieja,Apptainer,3BS4,4098,56,M3,303.56
+Torrevieja,Apptainer,3GQ1,1386,66,M3,54.98
+Torrevieja,Apptainer,3TDD,98914,89,M3,277842.6
+Venus,Without container,1B9J,8247,66,M3,469.19
+Venus,Without container,1ELW,1813,115,M3,35.4
+Venus,Without container,2B6N,3857,41,M3,81.01
+Venus,Without container,2OXW,2412,39,M3,29.78
+Venus,Without container,2OY2,2382,39,M3,29.19
+Venus,Without container,3BS4,4098,56,M3,78.76
+Venus,Without container,3GQ1,1386,66,M3,14.93
+Venus,Without container,3TDD,98914,89,M3,70619.48
+Venus,Singularity,1B9J,8247,66,M3,469.5
+Venus,Singularity,1ELW,1813,115,M3,35.35
+Venus,Singularity,2B6N,3857,41,M3,81.35
+Venus,Singularity,2OXW,2412,39,M3,29.88
+Venus,Singularity,2OY2,2382,39,M3,29.27
+Venus,Singularity,3BS4,4098,56,M3,78.66
+Venus,Singularity,3GQ1,1386,66,M3,14.97
+Venus,Singularity,3TDD,98914,89,M3,70575.77
+Venus,Docker,1B9J,8247,66,M3,468.88
+Venus,Docker,1ELW,1813,115,M3,35.52
+Venus,Docker,2B6N,3857,41,M3,81.04
+Venus,Docker,2OXW,2412,39,M3,29.79
+Venus,Docker,2OY2,2382,39,M3,29.19
+Venus,Docker,3BS4,4098,56,M3,78.77
+Venus,Docker,3GQ1,1386,66,M3,14.88
+Venus,Docker,3TDD,98914,89,M3,70625.41
+Venus,Apptainer,1B9J,8247,66,M3,469.11
+Venus,Apptainer,1ELW,1813,115,M3,35.48
+Venus,Apptainer,2B6N,3857,41,M3,81.18
+Venus,Apptainer,2OXW,2412,39,M3,30.12
+Venus,Apptainer,2OY2,2382,39,M3,29.43
+Venus,Apptainer,3BS4,4098,56,M3,78.81
+Venus,Apptainer,3GQ1,1386,66,M3,14.93
+Venus,Apptainer,3TDD,98914,89,M3,70405.58
+Jupiter,Without container,1B9J,8247,66,M3,1534.89
+Jupiter,Without container,1ELW,1813,115,M3,107.77
+Jupiter,Without container,2B6N,3857,41,M3,262.43
+Jupiter,Without container,2OXW,2412,39,M3,95.41
+Jupiter,Without container,2OY2,2382,39,M3,93.56
+Jupiter,Without container,3BS4,4098,56,M3,247.23
+Jupiter,Without container,3GQ1,1386,66,M3,44.74
+Jupiter,Without container,3TDD,98914,89,M3,225318.51
+Jupiter,Singularity,1B9J,8247,66,M3,1533.53
+Jupiter,Singularity,1ELW,1813,115,M3,107.65
+Jupiter,Singularity,2B6N,3857,41,M3,262.19
+Jupiter,Singularity,2OXW,2412,39,M3,95.31
+Jupiter,Singularity,2OY2,2382,39,M3,93.46
+Jupiter,Singularity,3BS4,4098,56,M3,247.01
+Jupiter,Singularity,3GQ1,1386,66,M3,44.67
+Jupiter,Singularity,3TDD,98914,89,M3,225684.47
+Jupiter,Docker,1B9J,8247,66,M3,1535.01
+Jupiter,Docker,1ELW,1813,115,M3,107.66
+Jupiter,Docker,2B6N,3857,41,M3,262.43
+Jupiter,Docker,2OXW,2412,39,M3,95.34
+Jupiter,Docker,2OY2,2382,39,M3,93.48
+Jupiter,Docker,3BS4,4098,56,M3,247.11
+Jupiter,Docker,3GQ1,1386,66,M3,44.73
+Jupiter,Docker,3TDD,98914,89,M3,225279.27
+Jupiter,Apptainer,1B9J,8247,66,M3,1534.04
+Jupiter,Apptainer,1ELW,1813,115,M3,107.81
+Jupiter,Apptainer,2B6N,3857,41,M3,262.32
+Jupiter,Apptainer,2OXW,2412,39,M3,95.33
+Jupiter,Apptainer,2OY2,2382,39,M3,93.49
+Jupiter,Apptainer,3BS4,4098,56,M3,247.12
+Jupiter,Apptainer,3GQ1,1386,66,M3,44.69
+Jupiter,Apptainer,3TDD,98914,89,M3,225165.39

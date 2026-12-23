@@ -1,0 +1,25 @@
+#!/bin/sh
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-1b9j-m1-s/ ./peptidos/1B9J_receptor.mol2 ./peptidos/1B9J_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-1b9j-m2-s/ ./peptidos/1B9J_receptor.mol2 ./peptidos/1B9J_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-1b9j-m3-s/ ./peptidos/1B9J_receptor.mol2 ./peptidos/1B9J_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-1elw-m1-s/ ./peptidos/1ELW_receptor.mol2 ./peptidos/1ELW_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-1elw-m2-s/ ./peptidos/1ELW_receptor.mol2 ./peptidos/1ELW_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-1elw-m3-s/ ./peptidos/1ELW_receptor.mol2 ./peptidos/1ELW_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-2b6n-m1-s/ ./peptidos/2B6N_receptor.mol2 ./peptidos/2B6N_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-2b6n-m2-s/ ./peptidos/2B6N_receptor.mol2 ./peptidos/2B6N_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-2b6n-m3-s/ ./peptidos/2B6N_receptor.mol2 ./peptidos/2B6N_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-2oxw-m1-s/ ./peptidos/2OXW_receptor.mol2 ./peptidos/2OXW_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-2oxw-m2-s/ ./peptidos/2OXW_receptor.mol2 ./peptidos/2OXW_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-2oxw-m3-s/ ./peptidos/2OXW_receptor.mol2 ./peptidos/2OXW_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-2oy2-m1-s/ ./peptidos/2OY2_receptor.mol2 ./peptidos/2OY2_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-2oy2-m2-s/ ./peptidos/2OY2_receptor.mol2 ./peptidos/2OY2_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-2oy2-m3-s/ ./peptidos/2OY2_receptor.mol2 ./peptidos/2OY2_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-3bs4-m1-s/ ./peptidos/3BS4_receptor.mol2 ./peptidos/3BS4_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-3bs4-m2-s/ ./peptidos/3BS4_receptor.mol2 ./peptidos/3BS4_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-3bs4-m3-s/ ./peptidos/3BS4_receptor.mol2 ./peptidos/3BS4_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-3gq1-m1-s/ ./peptidos/3GQ1_receptor.mol2 ./peptidos/3GQ1_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-3gq1-m2-s/ ./peptidos/3GQ1_receptor.mol2 ./peptidos/3GQ1_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-3gq1-m3-s/ ./peptidos/3GQ1_receptor.mol2 ./peptidos/3GQ1_peptide_charges.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-1.met ./force_field.dat pdbqt_dir ./outputs/output-3tdd-m1-s/ ./peptidos/3tdd_rec.mol2 ./peptidos/3tdd_lig.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-2.met ./force_field.dat pdbqt_dir ./outputs/output-3tdd-m2-s/ ./peptidos/3tdd_rec.mol2 ./peptidos/3tdd_lig.mol2
+singularity exec --bind $PWD --nv metadock2.sif /opt/metadock.sh -BD config-bd-3.met ./force_field.dat pdbqt_dir ./outputs/output-3tdd-m3-s/ ./peptidos/3tdd_rec.mol2 ./peptidos/3tdd_lig.mol2

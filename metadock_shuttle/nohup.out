@@ -1,0 +1,2769 @@
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-1b9j-m1/ * Receptor: ./peptidos/1B9J_receptor.mol2 * Ligand: ./peptidos/1B9J_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 21:45:34 UTC
+lun 07 sep 2026 21:47:50 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 17 LIGANDO FLEXIBLE
+	2  5
+	44  45
+	42  43
+	40  42
+	24  41
+	21  24
+	21  22
+	5  6
+	1  3
+	43  44
+	40  64
+	40  41
+	23  26
+	21  23
+	6  7
+	3  22
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 13.240 ms 	D2H 0.121 ms
+H2D 13.714 ms 	D2H 42.037 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.346245 seg
+	Tiempo Funcion de scoring: 0.367948 seg
+	Tiempo Ordenar: 0.036132 seg
+	Tiempo Mejorar: 118.008886 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 118.789673 seg
+	Time Seleccionar FLEX: 0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 118.789674 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-1b9j-m2/ * Receptor: ./peptidos/1B9J_receptor.mol2 * Ligand: ./peptidos/1B9J_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 21:47:50 UTC
+lun 07 sep 2026 21:52:02 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 17 LIGANDO FLEXIBLE
+	2  5
+	44  45
+	42  43
+	40  42
+	24  41
+	21  24
+	21  22
+	5  6
+	1  3
+	43  44
+	40  64
+	40  41
+	23  26
+	21  23
+	6  7
+	3  22
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 24.829 ms 	D2H 0.221 ms
+H2D 25.616 ms 	D2H 83.181 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.369504 seg
+	Tiempo Funcion de scoring: 0.497102 seg
+	Tiempo Ordenar: 0.015865 seg
+	Tiempo Mejorar: 235.297630 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 236.229163 seg
+	Time Seleccionar FLEX: -190858563711532032479705462848082391131505497660246038732265098612431489887267169302142787516860034921988154503060141368680076431461358725397836479394148374914230264063662754747217453496840531566967622975094784.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 236.229165 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-1b9j-m3/ * Receptor: ./peptidos/1B9J_receptor.mol2 * Ligand: ./peptidos/1B9J_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 21:52:03 UTC
+lun 07 sep 2026 22:00:08 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 17 LIGANDO FLEXIBLE
+	2  5
+	44  45
+	42  43
+	40  42
+	24  41
+	21  24
+	21  22
+	5  6
+	1  3
+	43  44
+	40  64
+	40  41
+	23  26
+	21  23
+	6  7
+	3  22
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 46.928 ms 	D2H 0.427 ms
+H2D 48.749 ms 	D2H 158.971 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.422765 seg
+	Tiempo Funcion de scoring: 0.740180 seg
+	Tiempo Ordenar: 0.015298 seg
+	Tiempo Mejorar: 467.317136 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 468.557899 seg
+	Time Seleccionar FLEX: 0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 468.557899 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-1elw-m1/ * Receptor: ./peptidos/1ELW_receptor.mol2 * Ligand: ./peptidos/1ELW_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:00:08 UTC
+lun 07 sep 2026 22:00:22 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 33 LIGANDO FLEXIBLE
+	6  9
+	101  102
+	99  101
+	86  100
+	83  85
+	73  74
+	70  73
+	68  70
+	58  59
+	55  58
+	53  55
+	37  54
+	34  37
+	34  35
+	20  23
+	20  21
+	2  7
+	99  113
+	99  100
+	83  86
+	83  84
+	71  84
+	68  71
+	68  69
+	56  69
+	53  56
+	53  54
+	36  40
+	34  36
+	23  35
+	20  22
+	9  21
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 4.471 ms 	D2H 0.043 ms
+H2D 4.785 ms 	D2H 10.088 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.325557 seg
+	Tiempo Funcion de scoring: 0.236135 seg
+	Tiempo Ordenar: 0.022813 seg
+	Tiempo Mejorar: 9.665013 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 10.256204 seg
+	Time Seleccionar FLEX: 0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 10.256205 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-1elw-m2/ * Receptor: ./peptidos/1ELW_receptor.mol2 * Ligand: ./peptidos/1ELW_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:00:22 UTC
+lun 07 sep 2026 22:00:45 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 33 LIGANDO FLEXIBLE
+	6  9
+	101  102
+	99  101
+	86  100
+	83  85
+	73  74
+	70  73
+	68  70
+	58  59
+	55  58
+	53  55
+	37  54
+	34  37
+	34  35
+	20  23
+	20  21
+	2  7
+	99  113
+	99  100
+	83  86
+	83  84
+	71  84
+	68  71
+	68  69
+	56  69
+	53  56
+	53  54
+	36  40
+	34  36
+	23  35
+	20  22
+	9  21
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 7.219 ms 	D2H 0.058 ms
+H2D 11.124 ms 	D2H 17.632 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.322350 seg
+	Tiempo Funcion de scoring: 0.235986 seg
+	Tiempo Ordenar: 0.034584 seg
+	Tiempo Mejorar: 17.963657 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 18.569553 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 18.569553 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-1elw-m3/ * Receptor: ./peptidos/1ELW_receptor.mol2 * Ligand: ./peptidos/1ELW_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:00:45 UTC
+lun 07 sep 2026 22:01:25 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 33 LIGANDO FLEXIBLE
+	6  9
+	101  102
+	99  101
+	86  100
+	83  85
+	73  74
+	70  73
+	68  70
+	58  59
+	55  58
+	53  55
+	37  54
+	34  37
+	34  35
+	20  23
+	20  21
+	2  7
+	99  113
+	99  100
+	83  86
+	83  84
+	71  84
+	68  71
+	68  69
+	56  69
+	53  56
+	53  54
+	36  40
+	34  36
+	23  35
+	20  22
+	9  21
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 12.198 ms 	D2H 0.114 ms
+H2D 12.443 ms 	D2H 37.408 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.346169 seg
+	Tiempo Funcion de scoring: 0.290221 seg
+	Tiempo Ordenar: 0.007474 seg
+	Tiempo Mejorar: 34.819412 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 35.482193 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 35.482193 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-2b6n-m1/ * Receptor: ./peptidos/2B6N_receptor.mol2 * Ligand: ./peptidos/2B6N_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:01:25 UTC
+lun 07 sep 2026 22:01:55 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 7 LIGANDO FLEXIBLE
+	9  12
+	23  39
+	23  24
+	3  10
+	23  25
+	12  24
+	1  3
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 5.120 ms 	D2H 0.072 ms
+H2D 5.524 ms 	D2H 11.842 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.317752 seg
+	Tiempo Funcion de scoring: 0.241668 seg
+	Tiempo Ordenar: 0.003914 seg
+	Tiempo Mejorar: 20.951270 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 21.521796 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 21.521796 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-2b6n-m2/ * Receptor: ./peptidos/2B6N_receptor.mol2 * Ligand: ./peptidos/2B6N_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:01:55 UTC
+lun 07 sep 2026 22:02:45 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 7 LIGANDO FLEXIBLE
+	9  12
+	23  39
+	23  24
+	3  10
+	23  25
+	12  24
+	1  3
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 8.259 ms 	D2H 0.125 ms
+H2D 8.833 ms 	D2H 23.134 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.336232 seg
+	Tiempo Funcion de scoring: 0.275120 seg
+	Tiempo Ordenar: 0.021764 seg
+	Tiempo Mejorar: 40.720122 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 41.372514 seg
+	Time Seleccionar FLEX: 0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 41.372515 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-2b6n-m3/ * Receptor: ./peptidos/2B6N_receptor.mol2 * Ligand: ./peptidos/2B6N_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:02:46 UTC
+lun 07 sep 2026 22:04:15 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 7 LIGANDO FLEXIBLE
+	9  12
+	23  39
+	23  24
+	3  10
+	23  25
+	12  24
+	1  3
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 14.565 ms 	D2H 0.238 ms
+H2D 15.392 ms 	D2H 44.956 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.340554 seg
+	Tiempo Funcion de scoring: 0.317784 seg
+	Tiempo Ordenar: 0.005456 seg
+	Tiempo Mejorar: 80.198752 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 80.886643 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 80.886644 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-2oxw-m1/ * Receptor: ./peptidos/2OXW_receptor.mol2 * Ligand: ./peptidos/2OXW_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:04:16 UTC
+lun 07 sep 2026 22:04:29 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 9 LIGANDO FLEXIBLE
+	2  6
+	28  37
+	21  29
+	18  19
+	1  3
+	28  29
+	18  21
+	3  19
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 3.739 ms 	D2H 0.060 ms
+H2D 4.126 ms 	D2H 7.716 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.326542 seg
+	Tiempo Funcion de scoring: 0.240782 seg
+	Tiempo Ordenar: 0.011526 seg
+	Tiempo Mejorar: 7.885418 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 8.469273 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 8.469274 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-2oxw-m2/ * Receptor: ./peptidos/2OXW_receptor.mol2 * Ligand: ./peptidos/2OXW_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:04:29 UTC
+lun 07 sep 2026 22:04:50 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 9 LIGANDO FLEXIBLE
+	2  6
+	28  37
+	21  29
+	18  19
+	1  3
+	28  29
+	18  21
+	3  19
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 5.659 ms 	D2H 0.083 ms
+H2D 5.854 ms 	D2H 14.229 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.330875 seg
+	Tiempo Funcion de scoring: 0.260601 seg
+	Tiempo Ordenar: 0.024143 seg
+	Tiempo Mejorar: 15.011836 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 15.635887 seg
+	Time Seleccionar FLEX: 13000288657651808951731794422249481578474703262879367691361181690982757333340395408783541534720.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 15.635888 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-2oxw-m3/ * Receptor: ./peptidos/2OXW_receptor.mol2 * Ligand: ./peptidos/2OXW_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:04:50 UTC
+lun 07 sep 2026 22:05:25 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 9 LIGANDO FLEXIBLE
+	2  6
+	28  37
+	21  29
+	18  19
+	1  3
+	28  29
+	18  21
+	3  19
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 9.129 ms 	D2H 0.139 ms
+H2D 9.766 ms 	D2H 26.228 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.339557 seg
+	Tiempo Funcion de scoring: 0.265195 seg
+	Tiempo Ordenar: 0.005608 seg
+	Tiempo Mejorar: 29.181734 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 29.809951 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 29.809953 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-2oy2-m1/ * Receptor: ./peptidos/2OY2_receptor.mol2 * Ligand: ./peptidos/2OY2_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:05:26 UTC
+lun 07 sep 2026 22:05:39 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 9 LIGANDO FLEXIBLE
+	2  6
+	28  37
+	21  29
+	18  19
+	1  3
+	28  29
+	18  21
+	3  19
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 3.581 ms 	D2H 0.058 ms
+H2D 5.047 ms 	D2H 6.658 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.324518 seg
+	Tiempo Funcion de scoring: 0.232553 seg
+	Tiempo Ordenar: 0.002668 seg
+	Tiempo Mejorar: 7.869496 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 8.436975 seg
+	Time Seleccionar FLEX: 0.186520 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 8.436975 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-2oy2-m2/ * Receptor: ./peptidos/2OY2_receptor.mol2 * Ligand: ./peptidos/2OY2_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:05:39 UTC
+lun 07 sep 2026 22:06:00 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 9 LIGANDO FLEXIBLE
+	2  6
+	28  37
+	21  29
+	18  19
+	1  3
+	28  29
+	18  21
+	3  19
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 5.636 ms 	D2H 0.072 ms
+H2D 5.759 ms 	D2H 12.722 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.327729 seg
+	Tiempo Funcion de scoring: 0.238486 seg
+	Tiempo Ordenar: 0.004889 seg
+	Tiempo Mejorar: 14.698759 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 15.290939 seg
+	Time Seleccionar FLEX: 906645727440606993268895733939985654775595836788162529921968781209700419500318195528369603940492800284864471791772087668267138948976900654133073162562652493895051921731652419584.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 15.290939 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-2oy2-m3/ * Receptor: ./peptidos/2OY2_receptor.mol2 * Ligand: ./peptidos/2OY2_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:06:00 UTC
+lun 07 sep 2026 22:06:34 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 9 LIGANDO FLEXIBLE
+	2  6
+	28  37
+	21  29
+	18  19
+	1  3
+	28  29
+	18  21
+	3  19
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 8.794 ms 	D2H 0.136 ms
+H2D 9.378 ms 	D2H 25.818 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.333823 seg
+	Tiempo Funcion de scoring: 0.277906 seg
+	Tiempo Ordenar: 0.005997 seg
+	Tiempo Mejorar: 28.652503 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 29.292571 seg
+	Time Seleccionar FLEX: -3443307998381841831404972205608520124465152.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 29.292572 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-3bs4-m1/ * Receptor: ./peptidos/3BS4_receptor.mol2 * Ligand: ./peptidos/3BS4_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:06:34 UTC
+lun 07 sep 2026 22:07:03 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 13 LIGANDO FLEXIBLE
+	2  5
+	34  35
+	32  34
+	16  33
+	13  16
+	13  14
+	1  3
+	32  54
+	32  33
+	15  19
+	13  15
+	3  14
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 4.724 ms 	D2H 0.071 ms
+H2D 5.343 ms 	D2H 10.533 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.329249 seg
+	Tiempo Funcion de scoring: 0.239232 seg
+	Tiempo Ordenar: 0.003201 seg
+	Tiempo Mejorar: 20.438868 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 21.016948 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 21.016948 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-3bs4-m2/ * Receptor: ./peptidos/3BS4_receptor.mol2 * Ligand: ./peptidos/3BS4_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:07:03 UTC
+lun 07 sep 2026 22:07:51 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 13 LIGANDO FLEXIBLE
+	2  5
+	34  35
+	32  34
+	16  33
+	13  16
+	13  14
+	1  3
+	32  54
+	32  33
+	15  19
+	13  15
+	3  14
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 7.667 ms 	D2H 0.114 ms
+H2D 8.078 ms 	D2H 21.142 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.332912 seg
+	Tiempo Funcion de scoring: 0.267326 seg
+	Tiempo Ordenar: 0.021257 seg
+	Tiempo Mejorar: 39.490348 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 40.123743 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 40.123743 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-3bs4-m3/ * Receptor: ./peptidos/3BS4_receptor.mol2 * Ligand: ./peptidos/3BS4_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:07:52 UTC
+lun 07 sep 2026 22:09:18 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 13 LIGANDO FLEXIBLE
+	2  5
+	34  35
+	32  34
+	16  33
+	13  16
+	13  14
+	1  3
+	32  54
+	32  33
+	15  19
+	13  15
+	3  14
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 13.018 ms 	D2H 0.197 ms
+H2D 13.933 ms 	D2H 39.001 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.336714 seg
+	Tiempo Funcion de scoring: 0.311679 seg
+	Tiempo Ordenar: 0.014888 seg
+	Tiempo Mejorar: 78.019705 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 78.704211 seg
+	Time Seleccionar FLEX: -191189646414373971141179784116062913954425252043714022485022246843014953693657167445339323564838566032896136135211097946932499875707661227137490843376696500922945318015257415359492579323299903194638838563065444032926955077632.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 78.704211 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-3gq1-m1/ * Receptor: ./peptidos/3GQ1_receptor.mol2 * Ligand: ./peptidos/3GQ1_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:09:18 UTC
+lun 07 sep 2026 22:09:26 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 13 LIGANDO FLEXIBLE
+	2  5
+	44  45
+	42  44
+	26  43
+	23  26
+	23  24
+	1  3
+	42  64
+	42  43
+	25  28
+	23  25
+	3  24
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 3.704 ms 	D2H 0.034 ms
+H2D 4.600 ms 	D2H 6.915 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.315330 seg
+	Tiempo Funcion de scoring: 0.217380 seg
+	Tiempo Ordenar: 0.014168 seg
+	Tiempo Mejorar: 4.203325 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 4.755181 seg
+	Time Seleccionar FLEX: -144192820624675270255554023671509650807583475584537955255585070328647928970390165342754449828613789660458316399555793538226298796646950673740612525183756560946835376740289912491005539889906962896994885624740166213683466846555190805371278145828988139226827509005974058537052980341865709568.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 4.755182 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-3gq1-m2/ * Receptor: ./peptidos/3GQ1_receptor.mol2 * Ligand: ./peptidos/3GQ1_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:09:26 UTC
+lun 07 sep 2026 22:09:37 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 13 LIGANDO FLEXIBLE
+	2  5
+	44  45
+	42  44
+	26  43
+	23  26
+	23  24
+	1  3
+	42  64
+	42  43
+	25  28
+	23  25
+	3  24
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 5.531 ms 	D2H 0.048 ms
+H2D 6.528 ms 	D2H 13.558 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.309111 seg
+	Tiempo Funcion de scoring: 0.223349 seg
+	Tiempo Ordenar: 0.015348 seg
+	Tiempo Mejorar: 7.588860 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 8.145657 seg
+	Time Seleccionar FLEX: 0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 8.145657 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-3gq1-m3/ * Receptor: ./peptidos/3GQ1_receptor.mol2 * Ligand: ./peptidos/3GQ1_peptide_charges.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:09:38 UTC
+lun 07 sep 2026 22:09:55 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 13 LIGANDO FLEXIBLE
+	2  5
+	44  45
+	42  44
+	26  43
+	23  26
+	23  24
+	1  3
+	42  64
+	42  43
+	25  28
+	23  25
+	3  24
+	1  2
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 9.409 ms 	D2H 0.084 ms
+H2D 22.167 ms 	D2H 21.267 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.334758 seg
+	Tiempo Funcion de scoring: 0.255215 seg
+	Tiempo Ordenar: 0.008797 seg
+	Tiempo Mejorar: 14.275348 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 14.889775 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 14.889776 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-1.met *  Output directory: ./outputs/output-3tdd-m1/ * Receptor: ./peptidos/3tdd_rec.mol2 * Ligand: ./peptidos/3tdd_lig.mol2
+Executing Metadock BD mode Now...OK
+lun 07 sep 2026 22:09:56 UTC
+mar 08 sep 2026 03:17:36 UTC
+
+		CONFIG FILE: config-bd-1.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  64
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 22 LIGANDO FLEXIBLE
+	62  68
+	60  62
+	54  56
+	49  52
+	43  46
+	28  29
+	24  43
+	22  24
+	14  20
+	10  12
+	6  9
+	60  75
+	56  60
+	52  54
+	46  49
+	29  32
+	26  28
+	24  26
+	20  22
+	12  14
+	9  10
+	5  6
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 288.893 ms 	D2H 1.244 ms
+H2D 146.787 ms 	D2H 488.212 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 0.871760 seg
+	Tiempo Funcion de scoring: 18.032139 seg
+	Tiempo Ordenar: 0.080516 seg
+	Tiempo Mejorar: 17598.768161 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 17617.882432 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 17617.882432 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-2.met *  Output directory: ./outputs/output-3tdd-m2/ * Receptor: ./peptidos/3tdd_rec.mol2 * Ligand: ./peptidos/3tdd_lig.mol2
+Executing Metadock BD mode Now...OK
+mar 08 sep 2026 03:17:36 UTC
+mar 08 sep 2026 13:17:23 UTC
+
+		CONFIG FILE: config-bd-2.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  128
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 22 LIGANDO FLEXIBLE
+	62  68
+	60  62
+	54  56
+	49  52
+	43  46
+	28  29
+	24  43
+	22  24
+	14  20
+	10  12
+	6  9
+	60  75
+	56  60
+	52  54
+	46  49
+	29  32
+	26  28
+	24  26
+	20  22
+	12  14
+	9  10
+	5  6
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 565.130 ms 	D2H 2.244 ms
+H2D 285.206 ms 	D2H 991.616 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 1.414125 seg
+	Tiempo Funcion de scoring: 35.529869 seg
+	Tiempo Ordenar: 0.122250 seg
+	Tiempo Mejorar: 35106.475798 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 35143.776536 seg
+	Time Seleccionar FLEX: -0.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 35143.776537 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+
+ 
+Config File: config-bd-3.met *  Output directory: ./outputs/output-3tdd-m3/ * Receptor: ./peptidos/3tdd_rec.mol2 * Ligand: ./peptidos/3tdd_lig.mol2
+Executing Metadock BD mode Now...OK
+mar 08 sep 2026 13:17:23 UTC
+mié 09 sep 2026 09:05:13 UTC
+
+		CONFIG FILE: config-bd-3.met 
+
+Flexibilidad:  1  FLEXIBILIDAD AUTOMATICO
+Modo:  0
+Tipo de Computo:  1 HETEROGENEO
+Identificador de dispositivo:  0
+Fase de Warm_UP:  0
+Fase de reparto de carga optimo:  1
+Conformaciones GPU(warm_up):  65536 
+Conformaciones Multicore CPU(warm_up):  64 
+Porcentaje de Conformaciones Multicore para Seleccion(warm_up):  50 
+Porcentaje de Conformaciones Multicore para Incluir(warm_up):  50 
+Limite tamaño de bloque (warm_up):  512 
+Pasadas optimizacion tamaño de bloque (warm_up):  1000 
+Fichero configuracion OPEN-MP:  ./openmp
+Fichero configuracion GPU:  ./gpu
+Fichero configuracion multiGPU:  ./multigpu
+Alarma activada: NO
+Duración de la alarma: 5 minutos)
+Modo obtencion enlaces rotables: 0 
+Función de scoring: 0 (ES+VDW+HBonds)
+Niveles para evitar el cálculo de la Energía Interna en VDW:  4
+ Niveles para evitar el cálculo de la Energía Interna en ES:  1
+ Angulo máximo de flexibilidad:  90
+ Semilla Automatica:  0 NO
+Semilla:  1
+Shift:  0.050000
+Rotation angle:  90
+Rotation angle Mutation:  20
+Tipo de Mejora:  1 MONTECARLO
+NEEImp:  0
+IMEFlex:  0
+NEIIni:  256
+PEMIni:  100
+IMEIni:  1000
+NEFMIni:  50
+NEFPIni:  50
+NEMSel:  50
+NEPSel:  50
+NMMCom:  20
+NMPCom:  0
+NPPCom:  0
+PEMUCom:  0
+IMEMUCom:  0
+PEMSel:  50
+IMEImp:  200
+NEMInc:  50
+NIRFin:  0
+NMIFin:  0
+Automatic threads:  1 AUTOMATIC
+Hilos primer nivel Inicializar:  1
+Hilos primer nivel Seleccionar:  1
+Numero de Hilos por bloque función Cálculo de FITNESS:  128
+Numero de Hilos por bloque función MOVE Inicializar:  128
+Numero de Hilos por bloque función ROTACION Inicializar:  128
+Numero de Hilos por bloque función QUAT Inicializar:  128
+Numero de Hilos por bloque función CURAND Inicializar:  128
+Hilos primer nivel Combinar:  1
+Hilos segundo nivel Combinar:  1
+Numero de Hilos por bloque función MOVE mejorar:  128
+Numero de Hilos por bloque función INCLUIR mejorar:  128
+Hilos primer nivel incluir:  1
+Automatic Threads first level: 32
+***************Nº de DEVICES 2 mode 0
+
+Rotable bonds: 22 LIGANDO FLEXIBLE
+	62  68
+	60  62
+	54  56
+	49  52
+	43  46
+	28  29
+	24  43
+	22  24
+	14  20
+	10  12
+	6  9
+	60  75
+	56  60
+	52  54
+	46  49
+	29  32
+	26  28
+	24  26
+	20  22
+	12  14
+	9  10
+	5  6
+
+GPU SOLVER MODE...
+******************
+
+0 NVIDIA A100-SXM4-40GB
+H2D 538.637 ms 	D2H 4.472 ms
+H2D 563.485 ms 	D2H 1917.398 ms 	
+Fases INICILIZAR:
+	Tiempo Generacion posiciones: 3.491879 seg
+	Tiempo Funcion de scoring: 70.590584 seg
+	Tiempo Ordenar: 0.153946 seg
+	Tiempo Mejorar: 70350.481916 seg
+	Tiempo Colocar: 0.000000 seg
+
+PHASES FLEXIBILYTY**:
+	*****************
+	WARM_UP: 0.000000 seg
+	*****************
+	Time Inicializar FLEX: 70425.164395 seg
+	Time Seleccionar FLEX: -10339337813766833176576.000000 seg
+	Time Combinar FLEX: 0.000000 seg
+	Time Mejorar FLEX: 0.000000 seg
+	Time Incluir FLEX: 0.000000 seg
+	Time Total FLEX: 70425.164397 seg
+
+*** EXTRAER CONFORMACIONES ***
+
+

@@ -1,0 +1,88 @@
+*** BLIND DOCKING Configuration file ***
+	*** MODE ***
+1				# 1.- AUTO,	0.- Rigido	
+0				# 0.- GPU, 1.- CPU, 2.- OMP, 3.- MULTIGPU
+1				# Tipo de computo para MULTIGPU. 0.- Homogeneo 1.- Heterogeneo
+1				# numero de dispositivo
+	*** Warm-Up ***
+0				# Fase de calentamiento. 0.-NO 	1.- SI
+1				# Fase de reparto de carga en multiGPU 0.-NO 1.-SI
+65536				# número de conformaciones para calentamiento GPU
+64				# Número de conformaciones para calentamiento Multicore CPU
+50
+50
+512				# Limite pruebas tamaño de bloque
+1000				# Limite pasadas calentamiento número de hilos por bloque
+openmp				# Fichero de optimizacion de multicore CPU
+gpu				# Fichero de optimizacion de GPU
+multigpu			# Fichero de optimizacion de multiGPU
+	*** Alarma de salida ***
+0				# 0.- Alarma desactivada 1.- Alarma activada
+5				# Duración en minutos.
+        *** Rotable bondos type ***
+0                               # 0.- OpenBabel 1.- PDBQT File
+	*** Scoring Function Type ***
+0				# 0.- ES+VDW+HBonds 1.- ES+VDW+HBonds+Desolv 2.- Autodock 4 function
+	*** Flexibility parameters ***
+4				# levels avoid calculation rotable bonds for VDW
+1				# levels avoid calculation rotable bonds for ES
+90				# flexibility angle
+	*** Scoring function generation parameters ***
+0				# Semilla automatica 0.-NO 1.-SI
+1				# Semilla manual
+0.05				#maximum shift
+90				#angulo máximo de rotación (grados)
+20				#angulo máximo de rotación en mutación	
+	*** Improve options ***
+1				# Tipos de mejora 0.- Local search 1.- Montecarlo
+	*** Metaheuristics parameters flexibility and environment***
+0				# NEEImp number of elements in environment for improve
+0				# IEMFlex
+	*** Metaheuristics parameters initialitation***
+128				#NEIIni
+100				#PEMIni in %
+1				#IMEIni
+50				#NEFMIni in %	
+50				#NEFPIni in %
+	*** Metaheuristic parameters selections ***
+50				#NEMSel in %
+50				#NEPSel in %
+*** Metaheuristic parameters combinations ***
+20				#NMMCom in %
+0				#NMPCom in %
+0				#NPPCom in %
+0				#PEMUCom in %
+0				#IMEMUCom 
+*** Metaheuristic parameters improve ***	
+50				#PEMImp % better elements 
+200				#IMEImp
+*** Metaheuristic parameters inclusion ***	
+50				#NEMInc in %
+	*** Metaheuristic finish condition ***
+1				#NIRFin
+1				#NMIFin
+*** Theads Parameters GPU ***
+1                               #Automatic MAX number of threads in first level
+1				#Threads1Ini
+1				#Threads1Sel
+128				#ThreadsperblockFit
+128				#ThreadsperblockMoveIni	
+128				#ThreadsperblockRotIni
+128				#ThreadsperblockQuatIni
+128				#ThreadsperblockRandomIni
+1				#Threads1Com
+1				#Threads2Com
+128				#ThreadsperblockMoveImp
+128				#ThreadsperblockIncImp
+1				#Threads1Inc
+*** OPEN-MP Parameters ***
+1				#Automatic MAX number of threads in first level
+4				#Threads1Ini
+4				#Threads1Fit
+1				#Threads2Fit
+4				#Threads1Sel
+4				#Threads1Com
+1				#Threads2Com
+4				#Threads1Imp
+4				#Threads1Inc
+

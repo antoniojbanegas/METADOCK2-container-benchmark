@@ -1,0 +1,4 @@
+ 
+Config File: config-bd-4.met *  Output directory: ./output-2bsm/ * Receptor: ./input/2bsm_rec.mol2 * Ligand: ./input/2bsm_lig.mol2
+Executing Metadock BD mode Now...OK
+lun 09 ene 2023 17:06:29 CET

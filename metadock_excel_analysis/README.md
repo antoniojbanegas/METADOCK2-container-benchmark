@@ -1,0 +1,2 @@
+# METADOCK 2 descriptive analysis
+Run `python analyze_excel.py singularity.xlsx results` using Python with pandas, numpy, matplotlib and openpyxl. Input workbook is the original supplied by the authors. The script uses PARA PAPER for aggregate timings and VENUS for transfer measurements. No repeated-run measurements or confidence intervals are reconstructed. Figure 5 is descriptive only. The workbook is not modified. Units follow the manuscript (seconds and milliseconds).
